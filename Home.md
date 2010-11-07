@@ -1,1 +1,9 @@
 Welcome to the Perspectives wiki!
+
+For more information about the project goals, please see the [[ main Perspectives page | http://www.cs.cmu.edu/~perspectives/ ]]. 
+
+You can install Perspectives via the main Mozilla Addons Page: [[Perspectives Extension | https://addons.mozilla.org/en-US/firefox/addon/7974/ ]] . 
+
+Latest public Release:  4.0 
+
+Contact:  For bugs or suggested features, please [ file an issue | https://github.com/danwent/Perspectives/issues ]].  
