@@ -10,6 +10,7 @@ We've made improvements in response to some of the most frequent requests from u
 * Support for beta releases of Firefox 4.0. 
 * Removed DNS look-ups that "leaked" info when the user was using an anonomysing proxy like TOR.
 * Better handling of pages with mixed content.  No longer show a green check-mark if the page include insecure content.  
+* Ability to explicitly request a notary query for the current page, even if Perspectives would not query by default.  
 * Many other fixes/enhancements
 
 We expect to release a bug-fix release (4.1) update in another week or two that will address issues introduced by this release, so get those bug reports in ASAP.  Thanks,
