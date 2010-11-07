@@ -7,6 +7,7 @@ We've made improvements in response to some of the most frequent requests from u
 * Default extension update now happens from addons.mozilla.org .  
 * New algorithm for trusting certificates from sites that regularly use multiple different SSL certificates.   This is common for some large banking sites. 
 * Ability for user to whitelist sites/domains, causing perspectives to always override security errors for those sites.  This is particularly useful if a site is known not to work well with Perspectives (e.g., it is on an internal LAN not reachable by Perspectives notary servers). 
+* Support for beta releases of Firefox 4.0. 
 * Removed DNS look-ups that "leaked" info when the user was using an anonomysing proxy like TOR.
 * Better handling of pages with mixed content.  No longer show a green check-mark if the page include insecure content.  
 * Many other fixes/enhancements
