@@ -6,4 +6,4 @@ You can install Perspectives via the main Mozilla Addons Page: [[Perspectives Ex
 
 Latest public Release:  4.0 
 
-Contact:  For bugs or suggested features, please [ file an issue | https://github.com/danwent/Perspectives/issues ]].  
+Contact:  For bugs or suggested enhancements, please [[ file an issue | https://github.com/danwent/Perspectives/issues ]].  
