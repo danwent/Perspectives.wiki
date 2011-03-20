@@ -12,4 +12,4 @@ Welcome to the Perspectives wiki!
 
 **Future Plans:**  [[ Suggested Enhancements ]]
 
-** Notary Server Project: ** Currently hosted on [[ github | http://gitorious.org/perspectives-notary-server ]] 
+** Notary Server Project: ** Currently hosted on [[ http://www.github.com/danwent/Perspectives-Server ]] 
