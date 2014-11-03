@@ -1,15 +1,8 @@
+#Perspectives Wiki
 Welcome to the Perspectives wiki!
 
-**Project Overview:** See the [[ main Perspectives page | http://www.cs.cmu.edu/~perspectives/ ]]. 
+[The ReadMe file](https://github.com/danwent/Perspectives/blob/master/README.md) should cover all of the basic things you want to know.
 
-**Install: ** You can install Perspectives via the main Mozilla Addons page at  [[Perspectives Extension | https://addons.mozilla.org/en-US/firefox/addon/7974/ ]] . 
+This wiki contains other information that may be updated between Perspectives releases:
 
-**Latest Release: ** 4.0 ([[ What is new in 4.0? | Change Log 4.0]]) 
-
-**Contact:**  For bugs or suggested enhancements, please [[ file an issue | https://github.com/danwent/Perspectives/issues ]].  
-
-**Contribute:**  Want to improve Perspectives?  We happily accept contributions.  Just fork the [[ latest code | https://github.com/danwent/Perspectives/tree/master ]], make the changes, and request for us to pull from your branch.  If you want to discuss the work before implementing, please  [[ file an issue | https://github.com/danwent/Perspectives/issues ]].
-
-**Future Plans:**  [[ Suggested Enhancements ]]
-
-** Notary Server Project: ** Currently hosted on [[ http://www.github.com/danwent/Perspectives-Server ]] 
+* [Perspectives Roadmap](https://github.com/danwent/Perspectives/wiki/Perspectives-Roadmap) - plans for the near and far future
