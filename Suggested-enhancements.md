@@ -1,3 +1,5 @@
+**Note: this page is quite old. Most feature requests and bugs are tracked as GitHub issues on our GitHub site. Feel free to file one for any bug or feature request.**
+
 This page is to track major features that have been suggested for future development: 
 
 * Chrome support:  A very common request.  Currently, google chrome does not support the APIs we would need to implement Perspectives as we do in Firefox.  We are currently working on a proof-of-concept for chrome, see: [[ https://github.com/disrani/Perspectives-chrome ]]. If you have experience with Chrome development, please contact us.  
