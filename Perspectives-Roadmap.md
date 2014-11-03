@@ -1,0 +1,1 @@
+This page outlines the plans for Perspectives development, both short-term and long-term.
