@@ -9,6 +9,7 @@ Questions, comments, and suggestions about the Perspectives Roadmap should be [s
 
 1. [GH 143](https://github.com/danwent/Perspectives/issues/143) Fix getRecentBadCerts behaviour
 2. [GHS 45](https://github.com/danwent/Perspectives-Server/issues/45) Scanner refactoring. Multipe issues that need fixing.
+  1. This would be much easier and faster if we refactored the scanner component so it was easier to test
 3. [GHS 30](https://github.com/danwent/Perspectives-Server/issues/30) Extract certificate data to separate database table. This is required to keep our database sizes sane, especially if we will be storing more than one type of certificate fingerprint
 4. [GHS 22](https://github.com/danwent/Perspectives-Server/issues/22) Fix server to display use SHA256 hashes
 	1. Add a database field to store SHA256 hashes
