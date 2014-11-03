@@ -5,14 +5,14 @@ Questions, comments, and suggestions about the Perspectives Roadmap should be [s
 
 # Current short-term priorities
 
-- [GH 143](https://github.com/danwent/Perspectives/issues/143) Fix getRecentBadCerts behaviour
-- [GHS 45](https://github.com/danwent/Perspectives-Server/issues/45) Scanner refactoring. Multipe issues that need fixing.
-- [GHS 30](https://github.com/danwent/Perspectives-Server/issues/30) Extract certificate data to separate database table. This is required to keep our database sizes sane, especially if we will be storing more than one type of certificate fingerprint
-- [GHS 22](https://github.com/danwent/Perspectives-Server/issues/22) Fix server to display use SHA256 hashes
+1. [GH 143](https://github.com/danwent/Perspectives/issues/143) Fix getRecentBadCerts behaviour
+2. [GHS 45](https://github.com/danwent/Perspectives-Server/issues/45) Scanner refactoring. Multipe issues that need fixing.
+3. [GHS 30](https://github.com/danwent/Perspectives-Server/issues/30) Extract certificate data to separate database table. This is required to keep our database sizes sane, especially if we will be storing more than one type of certificate fingerprint
+4. [GHS 22](https://github.com/danwent/Perspectives-Server/issues/22) Fix server to display use SHA256 hashes
 	1. Add a database field to store SHA256 hashes
 	2. Have the scanner begin calculating and both storing both hashes
 	3. Set a new way to request the SHA256 hash type when asking a server for info
-- [GH 149](https://github.com/danwent/Perspectives/issues/149) Client support for SHA256 hashes.
+5. [GH 149](https://github.com/danwent/Perspectives/issues/149) Client support for SHA256 hashes.
 
 
 # Medium-term
