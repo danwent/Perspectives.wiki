@@ -15,7 +15,10 @@ Questions, comments, and suggestions about the Perspectives Roadmap should be [s
 	1. Add a database field to store SHA256 hashes
 	2. Have the scanner begin calculating and both storing both hashes
 	3. Set a new way to request the SHA256 hash type when asking a server for info
-5. [GH 149](https://github.com/danwent/Perspectives/issues/149) Client support for SHA256 hashes.
+5. Upgrade existing servers to use the new hash code. Let them begin gathering data.
+    
+    Upgrading the heroku notaries will be easier. Upgrading the aws notaries will be more difficult, and they will have to go through two schema upgrades (2.x -> 3.0, and 3.0 -> newest).
+6. [GH 149](https://github.com/danwent/Perspectives/issues/149) Client support for SHA256 hashes.
 
 
 # Medium-term
