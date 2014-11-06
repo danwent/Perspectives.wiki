@@ -1,6 +1,6 @@
 This page outlines the plans for Perspectives development, both short-term and long-term. It will be updated whenever features are completed or plans change.
 
-Most minor features and fixes are tracked using GitHub Issues. This page is meant to simply collect and group the overall state of current issues to show our current priorities.
+Features and fixes are tracked using GitHub Issues. This page is meant to simply collect and group the overall state of current issues to show our current priorities.
 
 Questions, comments, and suggestions about the Perspectives Roadmap should be [sent to the mailing list](https://groups.google.com/group/perspectives-dev).
 
