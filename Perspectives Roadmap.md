@@ -1,4 +1,4 @@
-This page outlines the plans for Perspectives development of features that relevant and visible to users, both short-term and long-term. It will be updated whenever features are completed or plans change.
+This page outlines the plans for Perspectives features that are relevant and visible to users, both short-term and long-term. It will be updated whenever features are completed or plans change.
 
 Features and fixes are tracked using GitHub Issues. This page is meant to simply collect and group the overall state of current issues to show our current priorities.
 
