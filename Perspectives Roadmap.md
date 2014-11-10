@@ -1,10 +1,8 @@
-This page outlines the plans for Perspectives features that are relevant and visible to users, both short-term and long-term. It will be updated whenever features are completed or plans change.
+This page outlines the plans for Perspectives features that are relevant and visible to users, both short-term and long-term. It will be updated whenever features are completed or plans change (see the top of the page to note the time of last update).
 
 Features and fixes are tracked using GitHub Issues. This page is meant to simply collect and group the overall state of current issues to show our current priorities.
 
 Questions, comments, and suggestions about the Perspectives Roadmap should be [sent to the mailing list](https:/groups.google.com/group/perspectives-dev).
-
-Last updated: 2014-11-09
 
 # Current short-term priorities
 
