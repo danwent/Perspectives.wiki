@@ -1,3 +1,5 @@
+**If you know additional projects or information please feel free to add them!**
+
 # Similar approaches
 
 ## [Convergence Extra](https://github.com/mk-fg/convergence)
