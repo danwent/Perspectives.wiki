@@ -28,7 +28,9 @@ The original project was abandoned in March 2012 ( *for reasons yet to investiga
 
 1.  Why was the original project abandoned? Did the original author come up with a problem in the underlying concept?
 2.  What is the Convergence's people opinion on the current status of the project and the network?
-3.  Are Convergence notaries only intended for private use? [@mk-fg](https://github.com/mk-fg/convergence)
+3.  Are Convergence notaries only intended for private use?
+
+[@mk-fg](https://github.com/mk-fg/convergence):
 > ... all notaries I use are private anyway and there aren't any useable public ones (due to compatibility things outlined above), ...
 
 ## [Monkeysphere](https://web.monkeysphere.info)
