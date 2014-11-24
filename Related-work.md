@@ -1,4 +1,4 @@
-**If you know additional projects or information please feel free to add them!**
+**If you know additional projects or have more information please feel free to add them!**
 
 # Similar approaches
 
