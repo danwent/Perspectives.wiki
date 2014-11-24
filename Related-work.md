@@ -10,6 +10,8 @@ Convergence Extra ([AMO](https://addons.mozilla.org/en-US/firefox/addon/converge
 
 ( **TODO** current status on these limitations)
 
+* [SSL And The Future Of Authenticity (Video)](https://www.youtube.com/watch?v=pDmj_xe7EIQ)
+
 The original project was abandoned in March 2012 ( *for reasons yet to investigate* ).
 
 [@lambdor](https://groups.google.com/d/msg/perspectives-dev/fLPNSLGAUMc/odsqp1LR7bsJ):
@@ -28,8 +30,6 @@ The original project was abandoned in March 2012 ( *for reasons yet to investiga
 2.  What is the Convergence's people opinion on the current status of the project and the network?
 3.  Are Convergence notaries only intended for private use? [@mk-fg](https://github.com/mk-fg/convergence)
 > ... all notaries I use are private anyway and there aren't any useable public ones (due to compatibility things outlined above), ...
-
-* [SSL And The Future Of Authenticity (Video)](https://www.youtube.com/watch?v=pDmj_xe7EIQ)
 
 ## [Monkeysphere](https://web.monkeysphere.info)
 
@@ -122,7 +122,7 @@ href="https://www.example.com">a secure link!</a>`
 # Comparisons
 
 * OWASP AppSec Research 2013 - A Qualitative Comparison of SSL
-  Validation Alternatives [PDF](https://www.owasp.org/images/d/d4/A_Qualitative_Comparison_of_SSL_Validation_Alternatives_-_Henning_Perl%2BMichael_Brenner%2BMathew_Smith.pdf) [Video](https://www.youtube.com/watch?v=4bEGomcR6QU):
+  Validation Alternatives ([PDF](https://www.owasp.org/images/d/d4/A_Qualitative_Comparison_of_SSL_Validation_Alternatives_-_Henning_Perl%2BMichael_Brenner%2BMathew_Smith.pdf), [Video](https://www.youtube.com/watch?v=4bEGomcR6QU)):
 
 ![a qualitative comparison of ssl validation alternatives comparison](https://cloud.githubusercontent.com/assets/275915/5173732/5477cba6-742b-11e4-965e-13607f4f5b66.png)
 
