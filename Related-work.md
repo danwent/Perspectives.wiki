@@ -143,3 +143,5 @@ Certificate transparency enables anyone to run a server with an "append-only" lo
 * SLC .. Short-Lived Certificates
 * SK .. Sovereign Keys
 * CT .. Certificate Transparency
+
+* [Certificate Transparency - Comparison with Other Technologies](http://www.certificate-transparency.org/comparison)
