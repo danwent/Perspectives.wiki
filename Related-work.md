@@ -113,10 +113,11 @@ Certificate transparency enables anyone to run a server with an "append-only" lo
 ## [Online Certificate Status Protocol (OCSP) stapling](https://en.wikipedia.org/wiki/OCSP_stapling)
 
 X.509 certificates provide two revocation mechanisms:
-1. [Certificate Revokation List (CRL)](https://en.wikipedia.org/wiki/Revocation_list) is a list of all revoked certificates by a CA. Because the list grew too large over time they are no longer used.
+
+1. [Certificate Revokation Lists (CRL)](https://en.wikipedia.org/wiki/Revocation_list) which are lists of all revoked certificates by a CA. Because the list grew too large over time they are no longer used.
 2. [OCSP](https://en.wikipedia.org/wiki/Online_Certificate_Status_Protocol) which enables querying the current status of a single certificate. Because this reveals the visited site to the CA it raises a privacy issue.
 
-OCSP stapling "staples" the OCSP status of the certificate to the response of the visited webserver. The integrity of the response is guaranteed by a signature of the CA.
+OCSP stapling "staples" the OCSP status of the certificate to the response of the visited webserver. The integrity of the response is guaranteed by the signature of the CA.
 
 # Alternative networks
 
