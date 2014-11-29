@@ -132,16 +132,11 @@ Certificate transparency enables anyone to run a server with an "append-only" lo
 # Comparisons
 
 * OWASP AppSec Research 2013 - A Qualitative Comparison of SSL
-  Validation Alternatives ([PDF](https://www.owasp.org/images/d/d4/A_Qualitative_Comparison_of_SSL_Validation_Alternatives_-_Henning_Perl%2BMichael_Brenner%2BMathew_Smith.pdf), [Video](https://www.youtube.com/watch?v=4bEGomcR6QU)):
+  Validation Alternatives ([PDF](https://www.owasp.org/images/d/d4/A_Qualitative_Comparison_of_SSL_Validation_Alternatives_-_Henning_Perl%2BMichael_Brenner%2BMathew_Smith.pdf), [Video](https://www.youtube.com/watch?v=4bEGomcR6QU)): ![a qualitative comparison of ssl validation alternatives comparison](https://cloud.githubusercontent.com/assets/275915/5173732/5477cba6-742b-11e4-965e-13607f4f5b66.png)
 
-![a qualitative comparison of ssl validation alternatives comparison](https://cloud.githubusercontent.com/assets/275915/5173732/5477cba6-742b-11e4-965e-13607f4f5b66.png)
-
-* [Accountable Key Infrastructure (AKI): A Proposal for a Public-Key Validation Infrastructure (PDF)](https://www.cs.cmu.edu/~xia/resources/Documents/kim-www13.pdf):
-
-![accountable key infrastructure comparison](https://cloud.githubusercontent.com/assets/275915/5173726/4610277a-742b-11e4-89d4-1e3ec36cb66a.png)
-
-* SLC .. Short-Lived Certificates
-* SK .. Sovereign Keys
-* CT .. Certificate Transparency
+* [Accountable Key Infrastructure (AKI): A Proposal for a Public-Key Validation Infrastructure (PDF)](https://www.cs.cmu.edu/~xia/resources/Documents/kim-www13.pdf): ![accountable key infrastructure comparison](https://cloud.githubusercontent.com/assets/275915/5173726/4610277a-742b-11e4-89d4-1e3ec36cb66a.png)
+  *  SLC .. Short-Lived Certificates
+  *  SK .. Sovereign Keys
+  *  CT .. Certificate Transparency
 
 * [Certificate Transparency - Comparison with Other Technologies](http://www.certificate-transparency.org/comparison)
