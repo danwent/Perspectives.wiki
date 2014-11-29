@@ -70,6 +70,10 @@ FreeSpeechMe is a fork of Convergence ([Github](https://github.com/namecoin/Conv
 
 [Sovereign Keys: A Proposal to Make HTTPS and Email More Secure](https://www.eff.org/deeplinks/2011/11/sovereign-keys-proposal-make-https-and-email-more-secure)
 
+## Trust on first use (TOFU)
+
+The TOFU principle assumes that an attack is unlikely to happen on the first connection to a host. The certificate is cached and later used in any subsequent connections. While it works most of the time it is inherently insecure and also doesn't accommodate for new or additional certificates of the same host.
+
 ## [Trust Assertions for Certificate Keys (TACK)](http://tack.io)
 
 trust on first use
@@ -87,6 +91,8 @@ href="https://www.example.com">a secure link!</a>`
 > Some of these directives relate to protocols (DNSSEC, DANE, CT, TACK, Sovereign Keys) which aren't yet widely deployed, but they demonstrate the power of the s-link framework.
 
 ## [Certificate Transparency](http://www.certificate-transparency.org)
+
+Certificate transparency enables anyone to run a server with an "append-only" log of certificates (and expirations, revocations etc.) and provide an oversight of all CA certificates on the web. Because any new entry is hashed with the hash of the previous entry the log cannot be altered and rogue CAs or maliciously issued certificates can be more easily revealed (see DigiNotar incident).
 
 ## [Accountable Key Infrastructure (AKI)]()
 
