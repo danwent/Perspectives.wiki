@@ -1,5 +1,7 @@
 **If you know additional projects or have more information please feel free to add them!**
 
+The problem Perspectives tries to solve is: the server authenticating to the client (not the other way around).
+
 # Similar approaches
 
 ## [Convergence Extra](https://github.com/mk-fg/convergence)
@@ -56,9 +58,9 @@ Monkeysphere is a set of tools (including a Firefox extension, see [AMO](https:/
 2.  How do you get the Firefox extension to work?
 3.  **Do they Monkeysphere people consider "network perspective" (i.e. notaries) obsolete or do they see a place on top of the Monkeysphere layer? (IMPORTANT!)**
 
-## [Sovereign Keys](https://www.eff.org/sovereign-keys) and [Certificate Transparency](http://www.certificate-transparency.org)
+## [Sovereign Keys](https://www.eff.org/sovereign-keys), [Certificate Transparency](http://www.certificate-transparency.org) and [Accountable Key Infrastructure (AKI)](https://www.cs.cmu.edu/~xia/resources/Documents/kim-www13.pdf)
 
-Sovereign Keys and Certificate transparency both enable anyone to run a server with an "append-only" log of certificates (and expirations, revocations etc.) and thus provide an oversight of all CA certificates on the web. Because any new entry is hashed using the hash of the previous entry the log cannot be altered and rogue CAs or maliciously issued certificates can be revealed more easily (see DigiNotar incident).
+These approaches enable anyone to run a server with an "append-only" log of certificates (and expirations, revocations etc.) and thus provide an oversight of all CA certificates on the web. Because any new entry is hashed using the hash of the previous entry the log cannot be altered and rogue CAs or maliciously issued certificates can be revealed more easily (see DigiNotar incident).
 
 These entries can either be added by the servers themselves crawling the web or CAs notifying of any certificate changes. The webcrawling approach is similar to Perspective's notaries with the additional advantage that it's harder to change the timestamps afterwards.
 
@@ -73,11 +75,11 @@ These entries can either be added by the servers themselves crawling the web or 
 
 ## Trust on first use (TOFU) or Certificate pinning
 
-The TOFU principle assumes that an attack is unlikely to happen on the first connection to a host. The certificate is cached and later used in any subsequent connections. While it works most of the time it is inherently insecure and also doesn't accommodate for new or additional certificates of the same host.
+The TOFU principle assumes that an attack is unlikely to happen on the first connection to a host. The certificate is cached ("pinned") and later used in any subsequent connections. While it works most of the time it is inherently insecure and also doesn't accommodate for new or additional certificates of the same host.
 
 ## [Trust Assertions for Certificate Keys (TACK)](http://tack.io) and [Public Key Pinning](https://tools.ietf.org/wg/websec/draft-ietf-websec-key-pinning)
 
-TACK is a TLS extension that requires the server to send - along the with the certificate - an additional public key (TACK signing key (TSK)) which is cached and used to assert any future certificates. This solves the problem of a host having different certificates on different servers signed by different CAs and a rogue CA issuing false certificates. The TSK is trusted on first use and therefore suffers the from the same problem.
+TACK is a TLS extension that requires the server to send - along the with the certificate - an additional public key (TACK signing key (TSK)) which is cached and used to assert any future certificates. This solves the problem of a host having different certificates on different servers signed by different CAs and a rogue CA issuing false certificates. The TSK is trusted on first use and therefore suffers the from the same problems.
 
 Public key pinning is similar to TACK except it's implemented as an HTTP header.
 
@@ -93,10 +95,6 @@ href="https://www.example.com">a secure link!</a>`
 
 @secure-links.org:
 > Some of these directives relate to protocols (DNSSEC, DANE, CT, TACK, Sovereign Keys) which aren't yet widely deployed, but they demonstrate the power of the s-link framework.
-
-## [Accountable Key Infrastructure (AKI)]()
-
-[Accountable Key Infrastructure (AKI): A Proposal for a Public-Key Validation Infrastructure (PDF)](https://www.cs.cmu.edu/~xia/resources/Documents/kim-www13.pdf)
 
 ## [Namecoin's FreeSpeechMe](https://www.freespeechme.org)
 
