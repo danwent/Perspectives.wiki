@@ -56,7 +56,7 @@ Monkeysphere is a set of tools (including a Firefox extension, see [AMO](https:/
 2.  How do you get the Firefox extension to work?
 3.  **Do they Monkeysphere people consider "network perspective" (i.e. notaries) obsolete or do they see a place on top of the Monkeysphere layer? (IMPORTANT!)**
 
-## [FreeSpeechMe](https://www.freespeechme.org)
+## [Namecoin's FreeSpeechMe](https://www.freespeechme.org)
 
 FreeSpeechMe is a fork of Convergence ([Github](https://github.com/namecoin/Convergence)) which uses the [Namecoin](https://en.wikipedia.org/wiki/Namecoin) blockchain to authenticate(?) connections.
 
@@ -64,11 +64,16 @@ FreeSpeechMe is a fork of Convergence ([Github](https://github.com/namecoin/Conv
 
 [AMO](https://addons.mozilla.org/en-US/firefox/addon/certificate-patrol/?src=ss)
 
+## [Sovereign Keys](https://www.eff.org/sovereign-keys) and [Certificate Transparency](http://www.certificate-transparency.org)
+
+Sovereign Keys and Certificate transparency both enable anyone to run a server with an "append-only" log of certificates (and expirations, revocations etc.) and thus provide an oversight of all CA certificates on the web. Because any new entry is hashed using the hash of the previous entry the log cannot be altered and rogue CAs or maliciously issued certificates can be revealed more easily (see DigiNotar incident).
+
+These entries can either be added by the servers themselves crawling the web or CAs notifying of any certificate changes. The webcrawling approach is similar to Perspective's notaries with the additional advantage that it's harder to change the timestamps afterwards.
+
+* [eff.org - Sovereign Keys: A Proposal to Make HTTPS and Email More Secure](https://www.eff.org/deeplinks/2011/11/sovereign-keys-proposal-make-https-and-email-more-secure)
+* [ccc.de - 28C3 - Sovereign Keys: A proposal for fixing attacks on CAs and DNSSEC (Video)](https://media.ccc.de/browse/congress/2011/28c3-4798-en-sovereign_keys.html)
+
 # Different approaches
-
-## [Sovereign Keys](https://www.eff.org/sovereign-keys)
-
-[Sovereign Keys: A Proposal to Make HTTPS and Email More Secure](https://www.eff.org/deeplinks/2011/11/sovereign-keys-proposal-make-https-and-email-more-secure)
 
 ## Trust on first use (TOFU)
 
@@ -76,9 +81,7 @@ The TOFU principle assumes that an attack is unlikely to happen on the first con
 
 ## [Trust Assertions for Certificate Keys (TACK)](http://tack.io)
 
-trust on first use
-
-[Digital Underground - Moxie Marlinspike on TACK, Convergence and Trust Agility](http://threatpost.com/moxie-marlinspike-tack-convergence-and-trust-agility-053012/76622)
+[threatpost.com - Digital Underground - Moxie Marlinspike on TACK, Convergence and Trust Agility (Audio)](http://threatpost.com/moxie-marlinspike-tack-convergence-and-trust-agility-053012/76622)
 
 ## [Secure Links](http://www.secure-links.org)
 
@@ -88,11 +91,8 @@ pin-sha256=YWRmYXNkZmFzZGZhc2RmcXdlcnF3ZXJxd2VycXdlcnF=;
 pin-sha256=LPJNul+wow4m6DsqxbninhsWHlwfp0JecwQzYpOLmCQ=;"
 href="https://www.example.com">a secure link!</a>`
 
+@secure-links.org:
 > Some of these directives relate to protocols (DNSSEC, DANE, CT, TACK, Sovereign Keys) which aren't yet widely deployed, but they demonstrate the power of the s-link framework.
-
-## [Certificate Transparency](http://www.certificate-transparency.org)
-
-Certificate transparency enables anyone to run a server with an "append-only" log of certificates (and expirations, revocations etc.) and provide an oversight of all CA certificates on the web. Because any new entry is hashed with the hash of the previous entry the log cannot be altered and rogue CAs or maliciously issued certificates can be more easily revealed (see DigiNotar incident).
 
 ## [Accountable Key Infrastructure (AKI)]()
 
@@ -136,11 +136,9 @@ OCSP stapling "staples" the OCSP status of the certificate to the response of th
 # Comparisons
 
 * OWASP AppSec Research 2013 - A Qualitative Comparison of SSL
-  Validation Alternatives ([PDF](https://www.owasp.org/images/d/d4/A_Qualitative_Comparison_of_SSL_Validation_Alternatives_-_Henning_Perl%2BMichael_Brenner%2BMathew_Smith.pdf), [Video](https://www.youtube.com/watch?v=4bEGomcR6QU)): ![a qualitative comparison of ssl validation alternatives comparison](https://cloud.githubusercontent.com/assets/275915/5173732/5477cba6-742b-11e4-965e-13607f4f5b66.png)
-
-* [Accountable Key Infrastructure (AKI): A Proposal for a Public-Key Validation Infrastructure (PDF)](https://www.cs.cmu.edu/~xia/resources/Documents/kim-www13.pdf): ![accountable key infrastructure comparison](https://cloud.githubusercontent.com/assets/275915/5173726/4610277a-742b-11e4-89d4-1e3ec36cb66a.png)
-  *  SLC .. Short-Lived Certificates
-  *  SK .. Sovereign Keys
-  *  CT .. Certificate Transparency
-
+  Validation Alternatives ([PDF](https://www.owasp.org/images/d/d4/A_Qualitative_Comparison_of_SSL_Validation_Alternatives_-_Henning_Perl%2BMichael_Brenner%2BMathew_Smith.pdf), [Video](https://www.youtube.com/watch?v=4bEGomcR6QU))
+* [Accountable Key Infrastructure (AKI): A Proposal for a Public-Key Validation Infrastructure (PDF)](https://www.cs.cmu.edu/~xia/resources/Documents/kim-www13.pdf)
 * [Certificate Transparency - Comparison with Other Technologies](http://www.certificate-transparency.org/comparison)
+* [Search for Trust: An Analysis and Comparison of CA System Alternatives
+and Enhancements (PDF)](http://www.cs.dartmouth.edu/reports/TR2012-716.pdf)
+  * NOTE: This paper was probably sponsored by DigiCert so there is a conflict of interest. As such it doesn't come as a surprise that the current CA system ranks highest :)
