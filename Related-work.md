@@ -56,14 +56,6 @@ Monkeysphere is a set of tools (including a Firefox extension, see [AMO](https:/
 2.  How do you get the Firefox extension to work?
 3.  **Do they Monkeysphere people consider "network perspective" (i.e. notaries) obsolete or do they see a place on top of the Monkeysphere layer? (IMPORTANT!)**
 
-## [Namecoin's FreeSpeechMe](https://www.freespeechme.org)
-
-FreeSpeechMe is a fork of Convergence ([Github](https://github.com/namecoin/Convergence)) which uses the [Namecoin](https://en.wikipedia.org/wiki/Namecoin) blockchain to authenticate(?) connections.
-
-## [Certificate Patrol](https://patrol.psyced.org)
-
-[AMO](https://addons.mozilla.org/en-US/firefox/addon/certificate-patrol/?src=ss)
-
 ## [Sovereign Keys](https://www.eff.org/sovereign-keys) and [Certificate Transparency](http://www.certificate-transparency.org)
 
 Sovereign Keys and Certificate transparency both enable anyone to run a server with an "append-only" log of certificates (and expirations, revocations etc.) and thus provide an oversight of all CA certificates on the web. Because any new entry is hashed using the hash of the previous entry the log cannot be altered and rogue CAs or maliciously issued certificates can be revealed more easily (see DigiNotar incident).
@@ -73,7 +65,13 @@ These entries can either be added by the servers themselves crawling the web or 
 * [eff.org - Sovereign Keys: A Proposal to Make HTTPS and Email More Secure](https://www.eff.org/deeplinks/2011/11/sovereign-keys-proposal-make-https-and-email-more-secure)
 * [ccc.de - 28C3 - Sovereign Keys: A proposal for fixing attacks on CAs and DNSSEC (Video)](https://media.ccc.de/browse/congress/2011/28c3-4798-en-sovereign_keys.html)
 
+## [Certificate Patrol](https://patrol.psyced.org)
+
+[AMO](https://addons.mozilla.org/en-US/firefox/addon/certificate-patrol/?src=ss)
+
 # Different approaches
+
+## [Public Key Pinning](https://tools.ietf.org/wg/websec/draft-ietf-websec-key-pinning)
 
 ## Trust on first use (TOFU)
 
@@ -98,9 +96,13 @@ href="https://www.example.com">a secure link!</a>`
 
 [Accountable Key Infrastructure (AKI): A Proposal for a Public-Key Validation Infrastructure (PDF)](https://www.cs.cmu.edu/~xia/resources/Documents/kim-www13.pdf)
 
-## [Public Key Pinning](https://tools.ietf.org/wg/websec/draft-ietf-websec-key-pinning)
+## [Namecoin's FreeSpeechMe](https://www.freespeechme.org)
 
-# Certificate extensions
+FreeSpeechMe is a fork of Convergence ([Github](https://github.com/namecoin/Convergence)) which uses the [Namecoin](https://en.wikipedia.org/wiki/Namecoin) blockchain to store certificate information. By using the proof-of-work concept of Bitcoin this approach is more resistant to censorship (i.e. an agent cannot force the blockchain (the "CA") to accept arbitrary certificates) but the original problem of authenticity still persists as the blockchain has to be retrieved from someone.
+
+* [Peter Eckersley (Sovereign Keys) on Namecoin](https://lists.eff.org/pipermail/sovereign-keys/2012-January/000008.html)
+
+# Improvements to the current system
 
 ## [DNSSEC](https://www.dnssec-deployment.org)
 
@@ -118,6 +120,12 @@ X.509 certificates provide two revocation mechanisms:
 2. [OCSP](https://en.wikipedia.org/wiki/Online_Certificate_Status_Protocol) which enables querying the current status of a single certificate. Because this reveals the visited site to the CA it raises a privacy issue.
 
 OCSP stapling "staples" the OCSP status of the certificate to the response of the visited webserver. The integrity of the response is guaranteed by the signature of the CA.
+
+Also see "OCSP must-staple".
+
+## [Mutually Endorsing CA Infrastructure (MECAI)](https://kuix.de/mecai)
+
+## CCA
 
 # Alternative networks
 
@@ -139,6 +147,8 @@ OCSP stapling "staples" the OCSP status of the certificate to the response of th
   Validation Alternatives ([PDF](https://www.owasp.org/images/d/d4/A_Qualitative_Comparison_of_SSL_Validation_Alternatives_-_Henning_Perl%2BMichael_Brenner%2BMathew_Smith.pdf), [Video](https://www.youtube.com/watch?v=4bEGomcR6QU))
 * [Accountable Key Infrastructure (AKI): A Proposal for a Public-Key Validation Infrastructure (PDF)](https://www.cs.cmu.edu/~xia/resources/Documents/kim-www13.pdf)
 * [Certificate Transparency - Comparison with Other Technologies](http://www.certificate-transparency.org/comparison)
+* ccc.de - 28C3 - Sovereign Keys: A proposal for fixing attacks on CAs and DNSSEC (Video): ![ccc.de - 28C3 - Sovereign Keys: A proposal for fixing attacks on CAs and DNSSEC (Video)](https://cloud.githubusercontent.com/assets/275915/5237260/c30fd5ac-7879-11e4-81ce-3e21e8bfea87.png)
+  * @lambdor: Sorry for the bad quality but this image is taken from a video as I couldn't find the original document online.
 * [Search for Trust: An Analysis and Comparison of CA System Alternatives
 and Enhancements (PDF)](http://www.cs.dartmouth.edu/reports/TR2012-716.pdf)
   * NOTE: This paper was probably sponsored by DigiCert so there is a conflict of interest. As such it doesn't come as a surprise that the current CA system ranks highest :)
