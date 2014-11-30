@@ -71,13 +71,15 @@ These entries can either be added by the servers themselves crawling the web or 
 
 # Different approaches
 
-## [Public Key Pinning](https://tools.ietf.org/wg/websec/draft-ietf-websec-key-pinning)
-
-## Trust on first use (TOFU)
+## Trust on first use (TOFU) or Certificate pinning
 
 The TOFU principle assumes that an attack is unlikely to happen on the first connection to a host. The certificate is cached and later used in any subsequent connections. While it works most of the time it is inherently insecure and also doesn't accommodate for new or additional certificates of the same host.
 
-## [Trust Assertions for Certificate Keys (TACK)](http://tack.io)
+## [Trust Assertions for Certificate Keys (TACK)](http://tack.io) and [Public Key Pinning](https://tools.ietf.org/wg/websec/draft-ietf-websec-key-pinning)
+
+TACK is a TLS extension that requires the server to send - along the with the certificate - an additional public key (TACK signing key (TSK)) which is cached and used to assert any future certificates. This solves the problem of a host having different certificates on different servers signed by different CAs and a rogue CA issuing false certificates. The TSK is trusted on first use and therefore suffers the from the same problem.
+
+Public key pinning is similar to TACK except it's implemented as an HTTP header.
 
 [threatpost.com - Digital Underground - Moxie Marlinspike on TACK, Convergence and Trust Agility (Audio)](http://threatpost.com/moxie-marlinspike-tack-convergence-and-trust-agility-053012/76622)
 
