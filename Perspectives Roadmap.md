@@ -9,6 +9,7 @@ Questions, comments, and suggestions about the Perspectives Roadmap should be [s
 1. [Client #143](/danwent/Perspectives/issues/143) Fix getRecentBadCerts behaviour -- lambdor
 1. [Client #132](/danwent/Perspectives/issues/132) Add distrust all Authorities button -- lambdor
     1. [additional features](/lambdor/Perspectives/commit/8b409b96d2a4508453cecacd9335eb4be692107b)
+1. [Server #46](/danwent/Perspectives-Server/issues/46) Make default notaries more responsive/set up nginx proxies on default notaries -- daveschaefer
 1. [Server #45](/danwent/Perspectives-Server/issues/45) Scanner refactoring. Multipe issues that need fixing. -- daveschaefer
     1. This would be much easier and faster if we refactored the scanner component so it was easier to test
 1. [Server #30](/danwent/Perspectives-Server/issues/30) Extract certificate data to separate database table. This is required to keep our database sizes sane, especially if we will be storing more than one type of certificate fingerprint -- daveschaefer
@@ -27,7 +28,6 @@ Medium-term items are not listed in any particular priority.
 * [Client #60](danwent/Perspectives/issues/60), [Client #85](danwent/Perspectives/issues/85), [Client #103](danwent/Perspectives/issues/103) - Merge [tabinfo restructuring into master branch](lambdor/Perspectives/tree/tabinfo_restructuring) -- lambdor
     1. actual merge
     1. cleanup formatting and style(!) from 4.6 after merge with tabinfo_restructuring
-* [Server #46](/danwent/Perspectives-Server/issues/46) Make default notaries more responsive/set up nginx proxies on default notaries -- daveschaefer
 * [Server #19](/danwent/Perspectives-Server/issues/19) Add HTTPS support to notary servers -- daveschaefer
 * [Client #81](/danwent/Perspectives/issues/81) Query notaries over HTTPS
 * [Client #14](/danwent/Perspectives/issues/14) also validate certificates for embedded content that goes to a different domain -- lambdor
