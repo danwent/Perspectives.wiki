@@ -161,6 +161,6 @@ and Enhancements (PDF)](http://www.cs.dartmouth.edu/reports/TR2012-716.pdf)
 # New approaches
 
 * [Dename](https://github.com/andres-erbsen/dename) - NameCoin-style names using consensus instead of proof-of-work 
-** @lambdor: A hash log (see Sovereign Keys) with first-come-first-serve registration(!) and a qourum to verify it's integrity. Ungh!
+  * @lambdor: A hash log (see Sovereign Keys) with first-come-first-serve registration(!) and a qourum to verify it's integrity.
 * [CONIKS](http://eprint.iacr.org/2014/1004.pdf) - Privacy-preserving system for automatic key discovery and validation
-** @lambdor: Key exchange server using a hash log (see Sovereign Keys).
+  * @lambdor: Key exchange server using a hash log (see Sovereign Keys).
