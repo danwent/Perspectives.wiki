@@ -14,8 +14,9 @@ Convergence Extra ([AMO](https://addons.mozilla.org/en-US/firefox/addon/converge
 
 see [SSL And The Future Of Authenticity (Video)](https://www.youtube.com/watch?v=pDmj_xe7EIQ)
 
-Current status of these limitations in Perspectives (also see Roadmap):
-1.  A draft has been implemented in lambdor/Perspectives/tree/embedded_content but stalled
+Current status of these limitations in Perspectives (also see Roadmap, [Perspectives mailing list - Convergence](https://groups.google.com/forum/#!topic/perspectives-dev/fLPNSLGAUMc)):
+
+1.  Implemented in [embedded_content branch](/lambdor/Perspectives/tree/embedded_content), needs to be merged.
 2.  Needs to be implemented, see #81. 
 3.  Should be fixed with the new nginx servers but the notaries need to be updated
 
