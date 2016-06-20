@@ -10,6 +10,7 @@ Questions, comments, and suggestions about the Perspectives Roadmap should be [s
 1. [Client #132](/danwent/Perspectives/issues/132) Add distrust all Authorities button -- lambdor
     1. [additional features](/lambdor/Perspectives/commit/8b409b96d2a4508453cecacd9335eb4be692107b)
 1. [AMO Blocking Issues](/danwent/Perspectives/labels/blocks_amo_approval) Several issues are preventing Perspectives v4.6 from being fully approved by the addons.mozilla.org editing group. This affects how Perspectives is displayed on the amo website. -- daveschaefer
+  * The fix for this has been released as version 4.6.4, and uploaded to AMO for review! We will release a new version as soon as this is done.
 1. [Server #46](/danwent/Perspectives-Server/issues/46) Make default notaries more responsive/set up nginx proxies on default notaries -- daveschaefer
 1. [Server #45](/danwent/Perspectives-Server/issues/45) Scanner refactoring. Multipe issues that need fixing. -- daveschaefer
     1. This would be much easier and faster if we refactored the scanner component so it was easier to test
